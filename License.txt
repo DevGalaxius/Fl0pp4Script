@@ -1,0 +1,110 @@
+
+FL0PP4 OFFICIAL SCRIPT LICENSE v2.0 - "USE AT YOUR OWN RISK"
+
+{>-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------<}
+
+                                                                                                                                    
+                                                                           MMWWWMM                                                                                              
+                                                 MWWWWWWWWWWWWWWWWWWWWMWWMWWMMWMM                                                                                               
+                                              MWWWWM          MWMWMMMMMMMM                                                                                                      
+                                             WWMM           WWWW                                                                                                                
+                                           MWW           MMWWW            MWWWW     MWMMWW MMM                                                   WWMM                           
+                                           MMW          WWWWM            WWWWW    MWWWW     MM                                                 WWWWW                            
+                                           MMM         WWWWW            WWWW     MWWM       WW                                              MMWWWW                              
+                                            MWMMM    xWWWWW           MWWWW    WWWWM       MWM                                            MMWWWMM                               
+                                                 WMMWMWWWMMMMWMMN    MWWM    MWWWWM       WWWM                                          WWWMWWWM                                
+                                                   MWWWM   WWW     WWWWW    MWWWW        WWWW    NMMWMWMM        NWMMMWMMM           MMM MMWWW                                
+                                                  MWWWW   MMW    MMWWWW    WWWWW        WWWMM  MWWWWMMMWWM      MWWWMMMMWMW       WMWM  MWWWM                                   
+                                                 WWWWM    MM    MWWWWM    MWWWM        WWWWM  WWWWMW   MWM     WWWWM   WWWW    MMMMM   MWWWW                                    
+                                               MWWWW           MWWWW    MWWWWM       KWWWMM  NWWWW    MWWW   MWWWM    MWWWW  MMMM     MWWW   MMM                                
+                                              WWWWW           MWWMN    MMMWWM       MWWMW   MWWMM    WWWW  MWWWWW    MWWWM MWWMMMMMMWWWWWWWWMWM                                
+                                            WWWWW            MWWM   MMMM MWM       WWWM   MMWWM    WWWWW MMMWWWW   MMWWWMMMM       MWWW                                         
+                                          WWWWM             MWWX  MMMM   MWM     MWWM    MMWWM   WMWWWWMMMMWWWW   MWWWWMMMN       MWWMM                                         
+                               MMM    MWWWWWM               MWMMMMMM     MWM  MMMWM     MWWWMM MMWWWMMM WWWWMMM WWWWWWM         MMWWMN                                          
+                                MMMMMMWWM                    MWMM         MMMMMMM     MWWWW  MMWWM     MWWM  MMWWW             MMMMMMM                                          
+                                                                                     WWWWM            WWWM                                                                     
+                                                                                   MWWWM            MWWWM                                                                       
+                                                                                  MMWWW           MWWWW                                                                         
+                                                                                 MWWW            MWWWW                                                                          
+                                                                               MWWWM            WWWWW                                                                           
+                                                                              MMWWW           MMMWWM                                                           The tool is for educational purposes only. Do not use it for illegal activities.                                                             
+                                                                                                                                                                                
+                                                                               
+                                                                                
+                                                                                 [--] Made By Fl0pp4 [--]                      
+
+
+{>-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------<}
+
+Author: Fl0pp4 (@dev_galaxius)
+Project: Fl0pp4 Official Script
+
+By downloading, copying, modifying, running, or distributing this script,
+you agree to be bound by the terms below. If you do not agree, delete it.
+
+1. OWNERSHIP
+
+This script is an original creation of Fl0pp4. The name, branding, and
+core logic remain the property of the author. You are granted usage rights,
+not ownership.
+
+2. LICENSE GRANT
+
+You are free to:
+  a) Use the script for personal, educational, or commercial purposes
+  b) Modify, fork, and build upon it
+  c) Redistribute it, provided this license stays intact and visible
+
+You are NOT free to claim authorship or imply endorsement by Fl0pp4.
+
+3. USER RESPONSIBILITY - GOOD OR BAD USE
+
+This is a tool. How you use it is entirely your choice and your problem.
+
+Whether your use is legal, ethical, clever, dumb, helpful, harmful,
+or outright illegal, it has no connection to me. I did not commission it,
+I do not control it, and I do not condone any specific action taken with it.
+
+YOU ALONE are responsible for the consequences of running this code.
+
+4. NO WARRANTY
+
+THE SCRIPT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+It may contain bugs, it may break, it may do nothing. No support is promised.
+
+5. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL FL0PP4 BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE SCRIPT OR THE USE OR OTHER
+DEALINGS IN THE SCRIPT.
+
+This includes direct damages, data loss, account bans, system failure,
+legal action, or any other loss. You assume all risk.
+
+6. INDEMNIFICATION
+
+You agree to defend, indemnify, and hold harmless Fl0pp4 from any and all
+claims, lawsuits, or demands, including legal fees, arising from your use,
+misuse, or distribution of this script.
+
+7. NO AFFILIATION
+
+This script is independent. It is not affiliated with, sponsored by, or
+approved by any third-party platform, service, or company unless stated
+explicitly by the author.
+
+8. TERMINATION
+
+This license terminates automatically if you violate any term. Upon
+termination, you must cease all use and delete all copies.
+
+FINAL WORD
+
+Use it smart. Don't be reckless. And whatever happens after you hit run,
+remember: it was your finger on the keyboard, not mine.
+
+© Fl0pp4. All rights reserved for name and attribution.
